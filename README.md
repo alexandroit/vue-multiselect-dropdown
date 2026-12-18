@@ -10,9 +10,18 @@
 
 **[Documentation](https://alexandro.net/docs/vue/multiselect/vue-3/)** | **[npm](https://www.npmjs.com/package/@stackline/vue-multiselect-dropdown)** | **[Issues](https://github.com/alexandroit/vue-multiselect-dropdown/issues)** | **[Repository](https://github.com/alexandroit/vue-multiselect-dropdown)**
 
-**Current package version:** `3.1.10`
+**Current package version:** `3.1.11`
 
 ---
+
+## What's new in 3.1.11
+
+Security maintenance release. The published runtime code and public API are unchanged.
+
+- Development and build dependencies moved to fixed releases: `vite` 8.4.4 (CVE-2026-140097).
+- The Vue 2 documentation app (`docs-src/vue-2`, not published) must keep `vue` 2, which carries the low-severity CVE-2024-9506 (template compiler ReDoS) with no fix on the Vue 2 line; the published package and the Vue 3 docs app report no findings.
+- CI and release builds run on the Node.js 24.24.0 security release (Node.js 22 and 26 lanes moved to 22.24.0 and 26.15.1 where tested).
+- `npm audit` of the development install reports 1 vulnerability (previously 4).
 
 ## Why this package?
 
@@ -26,7 +35,7 @@ This README documents Vue 3 package `3.1.10`. It preserves the renderless and st
 
 | Item | Value |
 | --- | --- |
-| Package | `@stackline/vue-multiselect-dropdown@3.1.10` |
+| Package | `@stackline/vue-multiselect-dropdown@3.1.11` |
 | Peer: `vue` | `>=3.5.42 <4.0.0` |
 | Runtime dependencies | None; framework peers are supplied by the application |
 | Package format | ESM, CommonJS, and TypeScript declarations |
@@ -51,7 +60,7 @@ Each package family installs on its matching Vue family. Keep the package family
 For Vue 3 applications:
 
 ```bash
-npm install @stackline/vue-multiselect-dropdown@3.1.10 --save-exact
+npm install @stackline/vue-multiselect-dropdown@3.1.11 --save-exact
 ```
 
 For Vue 2 applications:
@@ -518,7 +527,7 @@ Set any key to `false` to disable that behavior. `backspaceRemovesLastWhenSearch
 
 ### Official Vue 3 Test Matrix
 
-The Vue 3 release was tested in a clean Vue `3.5.44` application with `@stackline/vue-multiselect-dropdown@3.1.10`. The docs use the same examples from that test app, including keyboard navigation, focus, ARIA behavior, badge counters, responsive action buttons, scrollable lists, dialog-safe body overlays, the corrected left-aligned placeholder with vertical centering, scoped-slot customization, headless/custom HTML, and the combobox contract checks for Backspace, Escape, focused badge removal, focus, and option ARIA.
+The Vue 3 release was tested in a clean Vue `3.5.44` application with `@stackline/vue-multiselect-dropdown@3.1.11`. The docs use the same examples from that test app, including keyboard navigation, focus, ARIA behavior, badge counters, responsive action buttons, scrollable lists, dialog-safe body overlays, the corrected left-aligned placeholder with vertical centering, scoped-slot customization, headless/custom HTML, and the combobox contract checks for Backspace, Escape, focused badge removal, focus, and option ARIA.
 
 The same core scenarios are validated for the visual skins:
 

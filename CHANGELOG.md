@@ -1,5 +1,12 @@
 # Changelog
 
+## 3.1.11 - 2026-12-18
+
+- Development and build dependencies moved to fixed releases: `vite` 8.4.4 (CVE-2026-140097).
+- The Vue 2 documentation app (`docs-src/vue-2`, not published) must keep `vue` 2, which carries the low-severity CVE-2024-9506 (template compiler ReDoS) with no fix on the Vue 2 line; the published package and the Vue 3 docs app report no findings.
+- CI and release builds run on the Node.js 24.24.0 security release (Node.js 22 and 26 lanes moved to 22.24.0 and 26.15.1 where tested).
+- `npm audit` of the development install reports 1 vulnerability (previously 4).
+
 ## 3.1.10 - 2026-11-04
 
 - Refresh the current framework and compatible build/test dependencies.
